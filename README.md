@@ -12,6 +12,7 @@
 | 4 | `04-server-architecture` | WAS, 웹서버, 로드밸런서, 서비스 등록 |
 | 5 | `05-logs-incident` | 로그 읽는 법, 장애 대응 순서 |
 | 6 | `06-deploy-rollback` | 배포 체크리스트, 백업, 롤백 |
+| 7 | `07-shell-commands` | cmd, PowerShell 명령어 정리 |
 
 ## 규칙
 - 매일 `daily/YYYY-MM-DD.md` 1개 (짧아도 OK)
