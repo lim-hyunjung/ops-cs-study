@@ -5,6 +5,7 @@
 ## 커리큘럼
 | 주차 | 폴더 | 주제 |
 |---|---|---|
+| 0 | `00-computer-basics` | CPU, 메모리, 저장장치, 메인보드, OS 기초 |
 | 1 | `01-network` | IP, 포트, DNS, NAT |
 | 2 | `02-security-access` | VPN, 방화벽, SSH, 프록시·리버스 프록시(Nginx) |
 | 3 | `03-linux` | 기본 명령어, 프로세스·포트·디스크·메모리 확인 |
