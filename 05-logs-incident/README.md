@@ -10,6 +10,12 @@
 | 1 | [01-incident-checklist.md](01-incident-checklist.md) | 장애 났을 때 확인 순서 체크리스트 |
 | 2 | [02-logs.md](02-logs.md) | 로그 종류, 위치, 읽는 법, 로그 레벨 |
 | 3 | [03-http-status-codes.md](03-http-status-codes.md) | 에러 코드로 범인 좁히기 |
+| 4 | [04-iir-writing.md](04-iir-writing.md) | IIR(장애 분석 보고서) 쓰는 법 + 템플릿 |
+
+## 📂 장애 사례 (cases/)
+| # | 사례 | 핵심 |
+|---|---|---|
+| 01 | [DB 커넥션이 3시간 동안 0개였던 날](cases/01-db-connection-pool-zero.md) | 풀 `total=0` → DB Listener `TNS-12531` |
 
 ## 장애 대응 기본 자세
 1. **영향 범위**와 **시작 시각**부터 적는다
