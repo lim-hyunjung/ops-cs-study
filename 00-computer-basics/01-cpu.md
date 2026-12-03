@@ -2,6 +2,19 @@
 
 > **한 줄 비유:** CPU는 식당의 **요리사**다. 주문(요청)이 들어오면 실제로 손을 움직여 처리하는 쪽.
 
+## 0. CPU는 이렇게 생겼다
+
+| 윗면 | 아랫면 |
+|---|---|
+| <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/Intel_CPU_Core_i7_6700K_Skylake_top.jpg" width="300" alt="Intel Core i7-6700K 윗면"/> | <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Intel_CPU_Core_i7_6700K_Skylake_bottom.jpg" width="300" alt="Intel Core i7-6700K 아랫면"/> |
+| 은색 금속 뚜껑(IHS). 모델명이 새겨져 있다 | 금색 접점 1,151개. 메인보드 소켓 핀과 맞닿는다 |
+
+<sub>사진: Intel Core i7-6700K (Skylake), Eric Gaba (Sting) / Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub>
+
+손바닥 반만 한 크기(약 3.7cm × 3.7cm)지만, 진짜 CPU는 뚜껑 안에 숨어 있는 손톱만 한 **다이(실리콘 칩)** 다.
+
+![CPU 구조: 단면과 다이 내부](images/cpu-structure.svg)
+
 ## 1. CPU가 하는 일
 - 프로그램의 명령어를 하나씩 읽고(Fetch) → 해석하고(Decode) → 실행한다(Execute).
 - 계산, 비교, 데이터 이동 같은 "일 자체"를 담당한다.
